@@ -1,8 +1,8 @@
-Welcome to the my-terraform-project wiki
-#Create a repo 
+# Welcome to the my-terraform-project wiki
+# Create a repo 
 gh repo create my-terraform-project --public --description "My Terraform project" 
 
-#connect with the server & add the readme.md file
+# connect with the server & add the readme.md file
 echo "# my-terraform-project" >> README.md
 git init
 git add README.md
