@@ -10,3 +10,5 @@ git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/LCO18371/my-terraform-project.git
 git push -u origin main
+
+![image](https://github.com/user-attachments/assets/c89bee26-b4c4-46dd-9597-a00d9e44f770)
